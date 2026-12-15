@@ -14,6 +14,17 @@ um arquivo em servidores Linux com cPanel ou DirectAdmin.
 Ele cruza metadados do arquivo com evidências em logs (web, painel, FTP,
 SSH/SFTP e terminal), gerando um relatório legível no terminal.
 
+
+## Início rápido
+
+```bash
+curl -O https://raw.githubusercontent.com/sr00t3d/cpanel-hf/main/hf.sh
+chmod +x hf.sh
+./hf.sh --mode user /home/account/public_html/suspeito.php
+```
+
+Detalhes completos em [Como Usar](#como-usar) abaixo.
+
 ## O que ele faz
 
 O script executa duas fases:
@@ -47,7 +58,7 @@ O script executa duas fases:
 1. **Baixe o arquivo no servidor:**
 
 ```bash
-curl -O https://raw.githubusercontent.com/sr00t3d/hf/refs/heads/main/hf.sh
+curl -O https://raw.githubusercontent.com/sr00t3d/cpanel-hf/main/hf.sh
 ```
 
 2. **Dê permissão de execução:**
@@ -67,7 +78,7 @@ chmod +x hf.sh
 ### Modo direto
 
 ```bash
-bash <(curl -fsSL 'https://raw.githubusercontent.com/sr00t3d/hf/refs/heads/main/hf.sh') <options>
+bash <(curl -fsSL 'https://raw.githubusercontent.com/sr00t3d/cpanel-hf/main/hf.sh') <options>
 ```
 
 ## Uso rápido
