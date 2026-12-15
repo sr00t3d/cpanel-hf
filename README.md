@@ -14,6 +14,16 @@ a file on Linux servers with cPanel or DirectAdmin.
 It cross-references file metadata with evidence in logs (web, panel, FTP,  
 SSH/SFTP and terminal), generating a readable report in the terminal.
 
+## Quick start
+
+```bash
+curl -O https://raw.githubusercontent.com/sr00t3d/cpanel-hf/main/hf.sh
+chmod +x hf.sh
+./hf.sh --mode user /home/account/public_html/suspect.php
+```
+
+Full details in [How to Use](#how-to-use) below.
+
 ## What it does
 
 The script executes two phases:
@@ -48,7 +58,7 @@ The script executes two phases:
 1. **Download the file on the server:**
 
 ```bash
-curl -O https://raw.githubusercontent.com/sr00t3d/hf/refs/heads/main/hf.sh
+curl -O https://raw.githubusercontent.com/sr00t3d/cpanel-hf/main/hf.sh
 ```
 
 2. **Grant execution permission:**
@@ -68,7 +78,7 @@ chmod +x hf.sh
 ### Direct mode
 
 ```bash
-bash <(curl -fsSL 'https://raw.githubusercontent.com/sr00t3d/hf/refs/heads/main/hf.sh') <options>
+bash <(curl -fsSL 'https://raw.githubusercontent.com/sr00t3d/cpanel-hf/main/hf.sh') <options>
 ```
 
 ## Quick usage
